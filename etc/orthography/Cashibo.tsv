@@ -3,92 +3,6 @@ Grapheme	IPA	Frequency
 )	NULL	
 [	NULL	
 ]	NULL	
-^ʔi'ã	ʔ i ã	2
-^ʔi'a	ʔ i a	2
-^no'õ	n o ʔ õ	2
-^ma'ĩ	m a ʔ ĩ	2
-^kʷɨ'õ	kʷ ɨ ʔ õ	2
-^pa'ĩ	p a ʔ ĩ	2
-βɨ'õ	β ɨ ʔ õ	2
-kʷɨ'βi	kʷ ɨ ʔ β i	2
-a'a	a ʔ a	2
-e'e	e ʔ e	100
-i'i	i ʔ i	100
-ɨ'ɨ	ɨ ʔ ɨ	100
-o'o	o ʔ o	100
-u'u	u ʔ u	100
-ã'ã	ã ʔ ã	100
-ẽ'ẽ	ẽ ʔ ẽ	100
-ĩ'ĩ	ĩ ʔ ĩ	100
-ɨ̃'ɨ̃	ɨ̃ ʔ ɨ̃	100
-õ'õ	õ ʔ õ	100
-ũ'ũ	ũ ʔ ũ	100
-a'e	a ʔ e	100
-a'i	a ʔ i	100
-a'ɨ	a ʔ ɨ	100
-a'o	a ʔ o	100
-a'u	a ʔ u	100
-e'a	e ʔ a	100
-e'i	e ʔ i	100
-e'ɨ	e ʔ ɨ	100
-e'o	e ʔ o	100
-e'u	e ʔ u	100
-i'a	i ʔ a	100
-i'e	i ʔ e	100
-i'ɨ	i ʔ ɨ	100
-i'o	i ʔ o	100
-i'u	i ʔ u	100
-ɨ'a	ɨ ʔ a	100
-ɨ'e	ɨ ʔ e	100
-ɨ'i	ɨ ʔ i	100
-ɨ'o	ɨ ʔ o	100
-ɨ'u	ɨ ʔ u	100
-o'a	o ʔ a	100
-o'e	o ʔ e	100
-o'i	o ʔ i	100
-o'ɨ	o ʔ ɨ	100
-o'u	o ʔ u	100
-u'a	u ʔ a	100
-u'e	u ʔ e	100
-u'i	u ʔ i	100
-u'ɨ	u ʔ ɨ	100
-u'o	u ʔ o	100
-a'ã	a ʔ ã	100
-a'ẽ	a ʔ ẽ	100
-a'ĩ	a ʔ ĩ	100
-a'ɨ̃	a ʔ ɨ̃	100
-a'õ	a ʔ õ	100
-a'ũ	a ʔ ũ	100
-e'ã	e ʔ ã	100
-e'ẽ	e ʔ ẽ	100
-e'ĩ	e ʔ ĩ	100
-e'ɨ̃	e ʔ ɨ̃	100
-e'õ	e ʔ õ	100
-e'ũ	e ʔ ũ	100
-i'ã	i ʔ ã	100
-i'ẽ	i ʔ ẽ	100
-i'ĩ	i ʔ ĩ	100
-i'ɨ̃	i ʔ ɨ̃	100
-i'õ	i ʔ õ	100
-i'ũ	i ʔ ũ	100
-ɨ'ã	ɨ ʔ ã	100
-ɨ'ẽ	ɨ ʔ ẽ	100
-ɨ'ĩ	ɨ ʔ ĩ	100
-ɨ'ɨ̃	ɨ ʔ ɨ̃	100
-ɨ'õ	ɨʔ õ	100
-ɨ'ũ	ɨ ʔ ũ	100
-o'ã	o ʔ ã	100
-o'ẽ	o ʔ ẽ	100
-o'ĩ	o ʔ ĩ	100
-o'ɨ̃	o ʔ ɨ̃	100
-o'õ	o ʔ õ	100
-o'ũ	o ʔ ũ	100
-u'ã	u ʔ ã	100
-u'ẽ	u ʔ ẽ	100
-u'ĩ	u ʔ ĩ	100
-u'ɨ̃	u ʔ ɨ̃	100
-u'õ	u ʔ õ	100
-u'ũ	u ʔ ũ	100
 ɨ	ɨ	284
 ɨ̃	ɨ̃	22
 o	o	146
@@ -127,7 +41,7 @@ oo	o o	19
 aa	a a	4
 uu	u u	7
 ɨɨ	ɨ ɨ	3
-^h	ʔ	2
+^h	h	2
 b	β	1
 ^ʔo's_̃a-$	ʔ o s ã	
 <̃>	NULL	1
